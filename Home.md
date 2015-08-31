@@ -1,4 +1,5 @@
 ## Things to implement in future versions
+###### Updated 8/31/15
 * <del>Add section on prefs frontend where users can supply `name` and `uriTemplate` to add in their own mailto handlers</del> __DONE__
  * <del>See if i can give the handlers descriptions so then when i allow custom mailto handler registrations then i can use the description to show as the text on the frontend</del __DONE__ I can save it but I dont want to, it might be used somewhere, Im not sure where, but if I decide to I still can do it, but who knows how its stored in db and stuff, right now im storing with os.file i like it
 * <del>List out from mailto handlers, in a section on frontend, mailto handlers that were found installed but not in the addons main list (`infoForWebmailHandlers`)</del> __DONE__
