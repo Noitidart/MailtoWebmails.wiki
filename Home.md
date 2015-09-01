@@ -11,3 +11,4 @@
 * when popular service deleted on server, if user already downloaded to file, it will not delete from there
 * test what happens when i take a popular to social.
 * respond with rdfobserver to keep pages up to date, in case 3rd party change
+* if a handler is intalled in firefox and is updated on server, when the update comes in, it doesnt update the installed details
