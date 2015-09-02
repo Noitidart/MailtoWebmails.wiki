@@ -23,3 +23,4 @@
 
 ## 9/2/15 todo
 * perf enahance, right now on every startup of addon its checking to ensure pop.json file is written, with noOverwrite:true. i should move this on load of client page. and only do on startup of addon, if it checks to see that perf for pending submit to server is present, and it is present, then check if pop.json is there aaaand if its not then cancel the pref for submit to server as no data exists.
+* When add a url that already exists, server gets it as edit, this is correct, but interesting, something to think more about
