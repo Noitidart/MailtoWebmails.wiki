@@ -11,10 +11,10 @@
 * when popular service deleted on server, if user already downloaded to file, it will not delete from there
 * test what happens when i take a popular to social.
 * respond with rdfobserver to keep pages up to date, in case 3rd party change
-* if a handler is intalled in firefox and is updated on server, when the update comes in, it doesnt update the installed details (tested with name)
+* <del>if a handler is intalled in firefox and is updated on server, when the update comes in, it doesnt update the installed details (tested with name)</del>
 
 ## 9/1/15
-* issue is that i have comast in sever with url_template X and old_url_templates blank. i have comcast installed with url_template Z and in file url_template Z and old_url_templates Y X. on load of fetch, its not identifying that comcast was updated even though update_time on server was increased
+* <del>issue is that i have comast in sever with url_template X and old_url_templates blank. i have comcast installed with url_template Z and in file url_template Z and old_url_templates Y X. on load of fetch, its not identifying that comcast was updated even though update_time on server was increased</del>
 
 ## pending todo
 * on uninstall, send message to all open clients, it should replace the innerHTML with uninstalled message
