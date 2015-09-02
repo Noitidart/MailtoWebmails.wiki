@@ -15,3 +15,7 @@
 
 ## 9/1/15
 * issue is that i have comast in sever with url_template X and old_url_templates blank. i have comcast installed with url_template Z and in file url_template Z and old_url_templates Y X. on load of fetch, its not identifying that comcast was updated even though update_time on server was increased
+
+## pending todo
+* on uninstall, send message to all open clients, it should replace the innerHTML with uninstalled message
+* observer 3rd party (or duplicate about:mailto pages) changes to protocols and update page
