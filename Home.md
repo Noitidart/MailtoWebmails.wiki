@@ -19,3 +19,4 @@
 ## pending todo
 * on uninstall, send message to all open clients, it should replace the innerHTML with uninstalled message
 * observer 3rd party (or duplicate about:mailto pages) changes to protocols and update page
+* make server backend and addon case insensitive for url_template's
