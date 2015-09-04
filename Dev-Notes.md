@@ -25,3 +25,6 @@
 * perf enahance, right now on every startup of addon its checking to ensure pop.json file is written, with noOverwrite:true. i should move this on load of client page. and only do on startup of addon, if it checks to see that perf for pending submit to server is present, and it is present, then check if pop.json is there aaaand if its not then cancel the pref for submit to server as no data exists.
 * When add a url that already exists, server gets it as edit, this is correct, but interesting, something to think more about
 * If user is in middle of edit, then uninstalls the thing they were editing, << test this, think about it, should probably make on uninstall check if editing_id is of it, if it is then clear the edit (not necessarily the form, think about it)
+
+## 9/3/15 Thoughts
+* Possible issue if focus about:mailto tab, delete pop.json then restart so focus comes back to this tab. Think more about it. Possible solution is to move the ensuring pop.json exists to page load, which is  to be done for perf anyways. Only time on startup it will need to ensure pop.json is when it finds that pref for pending submit, then it will check for file, if its not there, then cancels pending submit.
